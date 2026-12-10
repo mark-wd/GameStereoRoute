@@ -1,0 +1,6 @@
+/GameStereoRoute.exe
+/GameStereoRoute.exe.sha256
+*.pdb
+.vs/
+bin/
+obj/

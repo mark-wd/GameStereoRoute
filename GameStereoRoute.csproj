@@ -1,0 +1,23 @@
+<!-- For editors and debugging. build.cmd produces the released executable, so compiler options there take precedence. -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <!-- The compiler that build.cmd uses accepts nothing newer than C# 5. -->
+    <LangVersion>5</LangVersion>
+    <AssemblyName>GameStereoRoute</AssemblyName>
+    <RootNamespace>GameStereoRoute</RootNamespace>
+    <!-- src\Program.cs declares the assembly attributes. -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <ApplicationManifest>src\app.manifest</ApplicationManifest>
+    <ApplicationIcon>src\GameStereoRoute.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <EmbeddedResource Include="src\GameStereoRoute.ico" LogicalName="GameStereoRoute.ico" />
+  </ItemGroup>
+
+</Project>
